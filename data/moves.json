@@ -1480,6 +1480,129 @@
     }
   },
   {
+    "id": "cross-step",
+    "name": "Cross and open",
+    "style": "shuffle",
+    "difficulty": 1,
+    "buildsOn": ["knee-bounce"],
+    "focus": ["feet", "balance"],
+    "counts": "Open on 1 · cross on 3",
+    "summary": "Feet spring apart, then cross, one in front of the other, at half speed. The slow version of the criss-cross.",
+    "steps": [
+      "Feet together, knees soft, weight on the balls of your feet",
+      "On 1, give a tiny spring and land with your feet a bit wider than your hips",
+      "On 3, spring again and land with the right foot crossed in front of the left",
+      "Open again on the next 1, then cross with the left in front on 3"
+    ],
+    "tips": [
+      "The spring is barely off the floor: think bounce, not jump",
+      "Once it's easy, do it on every beat and you've got the criss-cross on the Rave tab"
+    ],
+    "mistakes": [
+      "Landing on your heels, which jars the knees and slows the next spring",
+      "Always crossing the same foot in front"
+    ],
+    "why": "Crossing is the one shape the other drills never make. Learn it slow so your feet don't tangle at full speed.",
+    "animation": {
+      "view": "front",
+      "beats": 8,
+      "keys": [
+        { "at": 0, "hip": [0, 81], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -38], "rHand": [14, -38], "say": "open", "ease": "hit" },
+        { "at": 1, "hip": [0, 84], "say": "hold" },
+        { "at": 1.5, "hip": [0, 88], "lFoot": [-8, 3], "rFoot": [8, 3] },
+        { "at": 2, "hip": [0, 81], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-10, -42], "rHand": [10, -42], "say": "cross: right in front", "ease": "hit" },
+        { "at": 3, "hip": [0, 84], "say": "hold" },
+        { "at": 3.5, "hip": [0, 88], "lFoot": [-8, 3], "rFoot": [8, 3] },
+        { "at": 4, "hip": [0, 81], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -38], "rHand": [14, -38], "say": "open", "ease": "hit" },
+        { "at": 5, "hip": [0, 84], "say": "hold" },
+        { "at": 5.5, "hip": [0, 88], "lFoot": [-8, 3], "rFoot": [8, 3] },
+        { "at": 6, "hip": [0, 81], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-10, -42], "rHand": [10, -42], "say": "cross: left in front", "ease": "hit" },
+        { "at": 7, "hip": [0, 84], "say": "hold" },
+        { "at": 7.5, "hip": [0, 88], "lFoot": [-8, 3], "rFoot": [8, 3] }
+      ]
+    }
+  },
+  {
+    "id": "slide-forward",
+    "name": "Slide forward",
+    "style": "shuffle",
+    "difficulty": 1,
+    "buildsOn": ["knee-lift"],
+    "focus": ["feet", "balance"],
+    "counts": "Step back on the beat · lift on 'and'",
+    "summary": "The slide back, flipped: the lifted foot steps down behind you while the standing foot slides forward. Half a reverse running man.",
+    "steps": [
+      "Stand on your left foot with the right knee lifted",
+      "On the beat, put the right foot down behind you and slide the left foot forward at the same moment",
+      "On the 'and', lift the right knee again and drag the left foot back under you",
+      "Do eight, then swap legs"
+    ],
+    "tips": [
+      "Keep your chest over your hips; the step back is short",
+      "Socks on a smooth floor again: the forward slide should feel like a skate"
+    ],
+    "mistakes": [
+      "Sitting back as the foot steps behind you",
+      "Lifting the front foot instead of sliding it"
+    ],
+    "why": "The reverse running man is this slide, swapping legs every beat. It feels backwards at first, which is why it gets its own drill.",
+    "animation": {
+      "view": "side",
+      "beats": 1,
+      "keys": [
+        { "at": 0, "hip": [0, 80], "lean": 3, "rFoot": [-14, 0], "lFoot": [14, 0], "lHand": [-6, -34], "rHand": [14, -22], "say": "step back", "ease": "hit" },
+        { "at": 0.5, "hip": [0, 86], "rFoot": [4, 24], "lFoot": [0, 0], "lHand": [2, -30], "rHand": [4, -34], "say": "lift" }
+      ]
+    }
+  },
+  {
+    "id": "pivot-turn",
+    "name": "Pivot turn",
+    "style": "shuffle",
+    "difficulty": 2,
+    "buildsOn": ["swivel-in-place", "quarter-turns"],
+    "focus": ["feet", "balance", "awareness"],
+    "counts": "An eighth of a turn on every beat",
+    "summary": "Use the swivel to turn on the spot: each twist of the heels turns you an eighth of the way round, so eight beats is a full circle.",
+    "steps": [
+      "Start with the swivel in place, weight on the balls of your feet",
+      "On the beat, push both heels to the right a little further than usual: you turn a bit to the left",
+      "On the 'and', bring the feet back under you, facing the new way",
+      "Eight swivels gets you all the way round. Then go the other way"
+    ],
+    "tips": [
+      "Pick a spot on the wall and find it again each time you come round",
+      "Arms close to the body turn you faster than arms out"
+    ],
+    "mistakes": [
+      "Turning with the shoulders first, so the feet get left behind",
+      "Rushing round in fewer beats; keep it to the count"
+    ],
+    "why": "A spin in a shuffle is just this turn sped up. Getting round on the balls of your feet without wobbling comes first.",
+    "animation": {
+      "view": "front",
+      "beats": 8,
+      "keys": [
+        { "at": 0, "turn": 0.0, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40], "say": "heels push, turn" },
+        { "at": 0.5, "turn": 0.0625, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 1, "turn": 0.125, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 1.5, "turn": 0.1875, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 2, "turn": 0.25, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 2.5, "turn": 0.3125, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 3, "turn": 0.375, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 3.5, "turn": 0.4375, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 4, "turn": 0.5, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40], "say": "halfway" },
+        { "at": 4.5, "turn": 0.5625, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 5, "turn": 0.625, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 5.5, "turn": 0.6875, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 6, "turn": 0.75, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 6.5, "turn": 0.8125, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] },
+        { "at": 7, "turn": 0.875, "hip": [0, 82], "lFoot": [-15, 0], "rFoot": [15, 0], "lHand": [-12, -40], "rHand": [12, -40] },
+        { "at": 7.5, "turn": 0.9375, "hip": [0, 86], "lFoot": [-9, 0], "rFoot": [9, 0] }
+      ]
+    }
+  },
+  {
     "id": "charleston-walk",
     "name": "Charleston walk-through",
     "style": "shuffle",
@@ -1571,6 +1694,41 @@
         { "at": 14.5, "hip": [-3, 87] },
         { "at": 15, "hip": [0, 82], "rFoot": [-4, 0], "say": "step" },
         { "at": 15.5, "hip": [4, 87] }
+      ]
+    }
+  },
+  {
+    "id": "shuffle-arms",
+    "name": "Shuffle arms",
+    "style": "shuffle",
+    "difficulty": 1,
+    "buildsOn": ["loose-arms", "knee-bounce"],
+    "focus": ["arms", "awareness"],
+    "counts": "Swing across on every beat",
+    "summary": "Bent arms swing low across the body, one then the other, on top of the bounce. Something to do with your hands while your feet learn.",
+    "steps": [
+      "Bounce on the spot, elbows bent, hands at hip height",
+      "On the beat, swing the right hand across in front of you to the left hip",
+      "On the next beat, swing it back out while the left hand swings across",
+      "Keep swapping, wrists loose, and let the shoulders turn a little with each swing"
+    ],
+    "tips": [
+      "Match the arms to your feet: the arm swings across as the opposite foot lands",
+      "Once it's automatic, try it with the running man"
+    ],
+    "mistakes": [
+      "Arms stiff and straight down, which makes the whole body look stiff",
+      "Swinging above the chest: keep it low and small on a busy floor"
+    ],
+    "why": "Most beginners freeze from the waist up while the feet work. Easy arms are what make it look like dancing.",
+    "animation": {
+      "view": "front",
+      "beats": 2,
+      "keys": [
+        { "at": 0, "hip": [0, 82], "head": -3, "rHand": [-12, -30], "rElbow": [1, -0.2], "lHand": [-14, -40], "say": "right across", "ease": "hit" },
+        { "at": 0.5, "hip": [0, 86], "head": 0, "rHand": [8, -42], "lHand": [-8, -42] },
+        { "at": 1, "hip": [0, 82], "head": 3, "lHand": [12, -30], "lElbow": [-1, -0.2], "rHand": [14, -40], "say": "left across", "ease": "hit" },
+        { "at": 1.5, "hip": [0, 86], "head": 0, "rHand": [8, -42], "lHand": [-8, -42] }
       ]
     }
   },
@@ -1850,6 +2008,124 @@
     }
   },
   {
+    "id": "criss-cross",
+    "name": "Criss-cross",
+    "style": "rave",
+    "difficulty": 2,
+    "buildsOn": ["rave-bounce", "cross-step"],
+    "focus": ["feet", "legs"],
+    "counts": "Open on 1 · cross on 2 · open on 3 · cross on 4",
+    "summary": "Little hops that land feet apart, then crossed, on every beat, swapping which foot crosses in front.",
+    "steps": [
+      "Hop and land with the feet apart (1)",
+      "Hop and land with the right foot crossed in front (2)",
+      "Hop open again (3)",
+      "Hop and cross with the left in front (4)"
+    ],
+    "tips": [
+      "Tiny hops: the feet barely leave the floor",
+      "Drop it in for four beats between other moves; it links into almost anything"
+    ],
+    "mistakes": [
+      "Big jumps that eat your energy in one track",
+      "Crossing so far you trip over your own feet"
+    ],
+    "animation": {
+      "view": "front",
+      "beats": 4,
+      "keys": [
+        { "at": 0, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "open", "ease": "hit" },
+        { "at": 0.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 1, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: right in front", "ease": "hit" },
+        { "at": 1.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 2, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "open", "ease": "hit" },
+        { "at": 2.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 3, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: left in front", "ease": "hit" },
+        { "at": 3.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] }
+      ]
+    }
+  },
+  {
+    "id": "reverse-running-man",
+    "name": "Reverse running man",
+    "style": "rave",
+    "difficulty": 3,
+    "buildsOn": ["running-man", "slide-forward"],
+    "focus": ["feet", "legs", "balance"],
+    "counts": "Lift on 'and', step back on the beat",
+    "summary": "The running man in reverse: each lifted foot steps down behind you while the standing foot slides forward.",
+    "steps": [
+      "Stand on your left foot and lift the right knee",
+      "On the beat, put the right foot down behind you while the left foot slides forward",
+      "Lift the left knee on the 'and'",
+      "Put it down behind you while the right foot slides forward, and repeat"
+    ],
+    "tips": [
+      "Learn it at 100 BPM; it's harder to feel than the forward version",
+      "Swap between forward and reverse every 8 for an easy combo"
+    ],
+    "mistakes": [
+      "Travelling backwards: the slide forward cancels the step back, so you stay on the spot",
+      "Leaning back; keep the chest over the hips"
+    ],
+    "animation": {
+      "view": "side",
+      "beats": 2,
+      "keys": [
+        { "at": 0, "hip": [0, 80], "lean": 3, "rFoot": [-14, 0], "lFoot": [14, 0], "lHand": [-6, -34], "rHand": [14, -22], "say": "step back", "ease": "hit" },
+        { "at": 0.5, "hip": [0, 86], "rFoot": [0, 0], "lFoot": [4, 24], "say": "lift" },
+        { "at": 1, "hip": [0, 80], "lFoot": [-14, 0], "rFoot": [14, 0], "lHand": [14, -22], "rHand": [-6, -34], "say": "step back", "ease": "hit" },
+        { "at": 1.5, "hip": [0, 86], "lFoot": [0, 0], "rFoot": [4, 24], "say": "lift" }
+      ]
+    }
+  },
+  {
+    "id": "shuffle-spin",
+    "name": "Shuffle spin",
+    "style": "rave",
+    "difficulty": 3,
+    "buildsOn": ["heel-toe", "pivot-turn"],
+    "focus": ["feet", "balance", "awareness"],
+    "counts": "2 swivels · spin on 3–4 · land on 5 · swivel back",
+    "summary": "Swivel sideways, then spin a full turn on the ball of one foot and land on the beat, ready for the next move.",
+    "steps": [
+      "Heel-toe sidestep to the right for 2 beats",
+      "On 3, step the right foot out and swing the arms to wind up",
+      "Spin a full turn to the left on the ball of the right foot over two beats, arms in",
+      "Land on 5 with both feet down, then swivel back"
+    ],
+    "tips": [
+      "Spot a point on the wall and whip your head round to find it again",
+      "Start with a half turn; the full turn comes with practice"
+    ],
+    "mistakes": [
+      "Spinning on a flat foot or a grippy sole, which twists the knee",
+      "Spinning on a crowded floor: check there's room first"
+    ],
+    "animation": {
+      "view": "front",
+      "beats": 8,
+      "keys": [
+        { "at": 0, "turn": 0, "hip": [-6, 83], "lFoot": [-14, 0], "rFoot": [2, 0], "lHand": [-10, -38], "rHand": [10, -38], "say": "heels" },
+        { "at": 0.5, "hip": [-2, 86] },
+        { "at": 1, "hip": [2, 83], "lFoot": [-3, 0], "rFoot": [7, 0], "say": "toes" },
+        { "at": 1.5, "hip": [5, 86] },
+        { "at": 2, "hip": [8, 80], "lFoot": [-4, 0], "rFoot": [20, 0], "lHand": [14, -30], "rHand": [-12, -32], "say": "wind up" },
+        { "at": 2.5, "turn": 0.25, "hip": [12, 88], "lFoot": [6, 10], "rFoot": [14, 0], "lHand": [-6, -40], "rHand": [6, -40], "say": "spin", "ease": "linear" },
+        { "at": 3, "turn": 0.5, "ease": "linear" },
+        { "at": 3.5, "turn": 0.75, "ease": "linear" },
+        { "at": 4, "turn": 1, "hip": [8, 80], "lFoot": [-4, 0], "rFoot": [20, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "land!", "ease": "hit" },
+        { "at": 4.5, "hip": [8, 86] },
+        { "at": 5, "hip": [4, 83], "lFoot": [-2, 0], "rFoot": [10, 0], "lHand": [-10, -38], "rHand": [10, -38], "say": "heels" },
+        { "at": 5.5, "hip": [0, 86] },
+        { "at": 6, "hip": [-4, 83], "lFoot": [-13, 0], "rFoot": [3, 0], "say": "toes" },
+        { "at": 6.5, "hip": [-6, 86] },
+        { "at": 7, "hip": [-6, 82], "lFoot": [-14, 0], "rFoot": [2, 0], "say": "bounce" },
+        { "at": 7.5, "hip": [-6, 86] }
+      ]
+    }
+  },
+  {
     "id": "shuffle-combo",
     "name": "Shuffle combo",
     "style": "rave",
@@ -1939,6 +2215,99 @@
         { "at": 30.5, "hip": [-3, 87] },
         { "at": 31, "hip": [0, 82], "rFoot": [-4, 0], "say": "step" },
         { "at": 31.5, "hip": [4, 87] }
+      ]
+    }
+  },
+  {
+    "id": "sideways-combo",
+    "name": "Sideways combo",
+    "style": "rave",
+    "difficulty": 3,
+    "buildsOn": ["spongebob", "criss-cross", "shuffle-spin"],
+    "focus": ["feet", "awareness"],
+    "counts": "8 Spongebob · 8 criss-cross · 8 heel-toe · 8 spin",
+    "summary": "A second loop built from the side-to-side moves: Spongebob, criss-cross, heel-toe and a spin to finish the phrase.",
+    "steps": [
+      "Spongebob for 8 beats, kicking right then left",
+      "Straight into the criss-cross for 8",
+      "Heel-toe sidestep right and back for 8",
+      "Two swivels, spin, land, swivel back: that's the last 8. Then round again"
+    ],
+    "tips": [
+      "Leave out the spin until it's solid; heel-toe for all 8 works too",
+      "Pair it with the Shuffle combo for a full 64-beat routine"
+    ],
+    "mistakes": [
+      "Rushing the spin and landing late: the land is on the 5, not after it"
+    ],
+    "animation": {
+      "view": "front",
+      "beats": 32,
+      "keys": [
+        { "at": 0, "turn": 0, "hip": [0, 82], "lFoot": [-5, 0], "rFoot": [28, 10], "lHand": [8, -34], "rHand": [-14, -34], "say": "spongebob" },
+        { "at": 0.5, "hip": [0, 87], "lFoot": [-5, 4], "rFoot": [-10, 5], "say": "in" },
+        { "at": 1, "hip": [0, 82], "lFoot": [-5, 0], "rFoot": [28, 10], "lHand": [8, -34], "rHand": [-14, -34] },
+        { "at": 1.5, "hip": [0, 87], "lFoot": [-5, 4], "rFoot": [-10, 5] },
+        { "at": 2, "hip": [0, 82], "lFoot": [-5, 0], "rFoot": [28, 10], "lHand": [8, -34], "rHand": [-14, -34] },
+        { "at": 2.5, "hip": [0, 87], "lFoot": [-5, 4], "rFoot": [-10, 5] },
+        { "at": 3, "hip": [0, 82], "lFoot": [-5, 0], "rFoot": [28, 10], "lHand": [8, -34], "rHand": [-14, -34] },
+        { "at": 3.5, "hip": [0, 87], "lFoot": [-5, 4], "rFoot": [-10, 5] },
+        { "at": 4, "hip": [0, 82], "rFoot": [5, 0], "lFoot": [-28, 10], "rHand": [-8, -34], "lHand": [14, -34], "say": "switch" },
+        { "at": 4.5, "hip": [0, 87], "rFoot": [5, 4], "lFoot": [10, 5], "say": "in" },
+        { "at": 5, "hip": [0, 82], "rFoot": [5, 0], "lFoot": [-28, 10], "rHand": [-8, -34], "lHand": [14, -34] },
+        { "at": 5.5, "hip": [0, 87], "rFoot": [5, 4], "lFoot": [10, 5] },
+        { "at": 6, "hip": [0, 82], "rFoot": [5, 0], "lFoot": [-28, 10], "rHand": [-8, -34], "lHand": [14, -34] },
+        { "at": 6.5, "hip": [0, 87], "rFoot": [5, 4], "lFoot": [10, 5] },
+        { "at": 7, "hip": [0, 82], "rFoot": [5, 0], "lFoot": [-28, 10], "rHand": [-8, -34], "lHand": [14, -34] },
+        { "at": 7.5, "hip": [0, 87], "rFoot": [5, 4], "lFoot": [10, 5] },
+        { "at": 8, "turn": 0, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "criss-cross", "ease": "hit" },
+        { "at": 8.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 9, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: right in front", "ease": "hit" },
+        { "at": 9.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 10, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "open", "ease": "hit" },
+        { "at": 10.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 11, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: left in front", "ease": "hit" },
+        { "at": 11.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 12, "turn": 0, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "open", "ease": "hit" },
+        { "at": 12.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 13, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: right in front", "ease": "hit" },
+        { "at": 13.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 14, "hip": [0, 80], "lFoot": [-18, 0], "rFoot": [18, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "open", "ease": "hit" },
+        { "at": 14.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 15, "hip": [0, 80], "lFoot": [6, 0], "rFoot": [-6, 0], "lHand": [-8, -42], "rHand": [8, -42], "say": "cross: left in front", "ease": "hit" },
+        { "at": 15.5, "hip": [0, 88], "lFoot": [-8, 4], "rFoot": [8, 4] },
+        { "at": 16, "turn": 0, "hip": [-12, 83], "lFoot": [-20, 0], "rFoot": [-4, 0], "lHand": [-10, -38], "rHand": [10, -38], "say": "heel-toe" },
+        { "at": 16.5, "hip": [-8.0, 86] },
+        { "at": 17, "hip": [-4, 83], "lFoot": [-9, 0], "rFoot": [1, 0], "say": "toes" },
+        { "at": 17.5, "hip": [0.0, 86] },
+        { "at": 18, "hip": [4, 83], "lFoot": [-4, 0], "rFoot": [12, 0], "say": "heels" },
+        { "at": 18.5, "hip": [8.0, 86] },
+        { "at": 19, "hip": [12, 83], "lFoot": [7, 0], "rFoot": [17, 0], "say": "toes" },
+        { "at": 19.5, "hip": [12.0, 86] },
+        { "at": 20, "hip": [12, 83], "lFoot": [4, 0], "rFoot": [20, 0], "say": "reverse" },
+        { "at": 20.5, "hip": [8.0, 86] },
+        { "at": 21, "hip": [4, 83], "lFoot": [-1, 0], "rFoot": [9, 0], "say": "toes" },
+        { "at": 21.5, "hip": [0.0, 86] },
+        { "at": 22, "hip": [-4, 83], "lFoot": [-12, 0], "rFoot": [4, 0], "say": "heels" },
+        { "at": 22.5, "hip": [-8.0, 86] },
+        { "at": 23, "hip": [-12, 83], "lFoot": [-17, 0], "rFoot": [-7, 0], "say": "toes" },
+        { "at": 23.5, "hip": [-12.0, 86] },
+        { "at": 24, "turn": 0, "hip": [-6, 83], "lFoot": [-14, 0], "rFoot": [2, 0], "lHand": [-10, -38], "rHand": [10, -38], "say": "spin" },
+        { "at": 24.5, "hip": [-2, 86] },
+        { "at": 25, "hip": [2, 83], "lFoot": [-3, 0], "rFoot": [7, 0], "say": "toes" },
+        { "at": 25.5, "hip": [5, 86] },
+        { "at": 26, "hip": [8, 80], "lFoot": [-4, 0], "rFoot": [20, 0], "lHand": [14, -30], "rHand": [-12, -32], "say": "wind up" },
+        { "at": 26.5, "turn": 0.25, "hip": [12, 88], "lFoot": [6, 10], "rFoot": [14, 0], "lHand": [-6, -40], "rHand": [6, -40], "say": "spin", "ease": "linear" },
+        { "at": 27, "turn": 0.5, "ease": "linear" },
+        { "at": 27.5, "turn": 0.75, "ease": "linear" },
+        { "at": 28, "turn": 1, "hip": [8, 80], "lFoot": [-4, 0], "rFoot": [20, 0], "lHand": [-14, -36], "rHand": [14, -36], "say": "land!", "ease": "hit" },
+        { "at": 28.5, "hip": [8, 86] },
+        { "at": 29, "hip": [4, 83], "lFoot": [-2, 0], "rFoot": [10, 0], "lHand": [-10, -38], "rHand": [10, -38], "say": "heels" },
+        { "at": 29.5, "hip": [0, 86] },
+        { "at": 30, "hip": [-4, 83], "lFoot": [-13, 0], "rFoot": [3, 0], "say": "toes" },
+        { "at": 30.5, "hip": [-6, 86] },
+        { "at": 31, "hip": [-6, 82], "lFoot": [-14, 0], "rFoot": [2, 0], "say": "bounce" },
+        { "at": 31.5, "hip": [-6, 86] }
       ]
     }
   },
